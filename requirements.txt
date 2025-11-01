@@ -1,0 +1,9 @@
+# Markdown to PDF Converter Dependencies
+# Note: System dependencies required before installing weasyprint
+# macOS: brew install cairo pango gdk-pixbuf libffi
+# Linux: See README.md for distribution-specific instructions
+
+markdown2>=2.4.0
+weasyprint>=60.0
+Pygments>=2.16.0
+click>=8.1.0

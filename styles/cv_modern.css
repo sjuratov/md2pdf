@@ -1,0 +1,216 @@
+/* Modern CV Style Template */
+/* Clean, contemporary design with bold typography */
+
+@page {
+    size: A4;
+    margin: 1.5cm 2cm;
+    
+    @bottom-right {
+        content: counter(page);
+        font-size: 9pt;
+        color: #999;
+        font-family: 'Segoe UI', sans-serif;
+    }
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 10pt;
+    line-height: 1.65;
+    color: #333;
+    background: white;
+}
+
+/* Headings */
+h1 {
+    font-size: 28pt;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 6pt;
+    letter-spacing: -1pt;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 1pt;
+    margin-top: 20pt;
+    margin-bottom: 12pt;
+    padding-bottom: 8pt;
+    border-bottom: 3pt solid #000;
+    page-break-after: avoid;
+}
+
+h3 {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #000;
+    margin-top: 14pt;
+    margin-bottom: 4pt;
+    page-break-after: avoid;
+}
+
+h4 {
+    font-size: 10pt;
+    font-weight: 600;
+    color: #666;
+    margin-top: 10pt;
+    margin-bottom: 4pt;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 10pt;
+    text-align: left;
+}
+
+/* Strong and Emphasis */
+strong {
+    font-weight: 700;
+    color: #000;
+}
+
+em {
+    font-style: italic;
+    color: #666;
+}
+
+/* Links */
+a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 20pt;
+    margin-bottom: 12pt;
+}
+
+li {
+    margin-bottom: 6pt;
+}
+
+ul li {
+    list-style-type: none;
+    position: relative;
+}
+
+ul li::before {
+    content: "→";
+    color: #000;
+    font-weight: bold;
+    font-size: 11pt;
+    position: absolute;
+    left: -16pt;
+}
+
+/* Horizontal Rules */
+hr {
+    border: none;
+    border-top: 2pt solid #f0f0f0;
+    margin: 20pt 0;
+}
+
+/* Code */
+code {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+    font-size: 9pt;
+    background-color: #f5f5f5;
+    padding: 2pt 6pt;
+    border-radius: 4pt;
+    font-weight: 500;
+}
+
+pre {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+    font-size: 9pt;
+    background-color: #f8f8f8;
+    padding: 12pt;
+    border-left: 4pt solid #000;
+    margin: 12pt 0;
+    border-radius: 4pt;
+}
+
+/* Blockquotes */
+blockquote {
+    margin: 14pt 0;
+    padding: 12pt 18pt;
+    border-left: 5pt solid #000;
+    background-color: #fafafa;
+    font-size: 10.5pt;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14pt 0;
+}
+
+th {
+    background-color: #000;
+    color: white;
+    font-weight: 700;
+    padding: 10pt;
+    text-align: left;
+}
+
+td {
+    padding: 10pt;
+    border-bottom: 1pt solid #e8e8e8;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Contact Information */
+h1 + p {
+    font-size: 11pt;
+    color: #666;
+    margin-bottom: 8pt;
+    font-weight: 500;
+}
+
+h1 + p + p {
+    font-size: 10pt;
+    color: #999;
+    margin-bottom: 20pt;
+}
+
+/* Section Spacing */
+h2 + h3 {
+    margin-top: 12pt;
+}
+
+h3 + p {
+    font-style: italic;
+    color: #888;
+    margin-bottom: 10pt;
+    font-size: 9.5pt;
+}
+
+/* Key Strengths */
+strong:first-child {
+    color: #000;
+}
+
+/* Print Optimization */
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
